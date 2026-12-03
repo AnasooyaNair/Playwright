@@ -1,0 +1,30 @@
+[
+    {
+        "scenario": "Valid login",
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "expectedResult": "success",
+        "expectedMessage": ""
+    },
+    {
+        "scenario": "Invalid password",
+        "username": "standard_user",
+        "password": "secret123",
+        "expectedResult": "error",
+        "expectedMessage": "Username and password do not match"
+    },
+    {
+        "scenario": "Invalid username",
+        "username": "invalid_user",
+        "password": "secret_sauce",
+        "expectedResult": "error",
+        "expectedMessage": "Username and password do not match"
+    },
+	{
+        "scenario": "Invalid username and Invalid password",
+        "username": "invalid_user",
+        "password": "invalid_password",
+        "expectedResult": "error",
+        "expectedMessage": "Username and password do not match"
+    }
+]
