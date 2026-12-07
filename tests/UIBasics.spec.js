@@ -20,7 +20,7 @@ test('test', async ({ page }) => {
   await page.locator('[data-test="finish"]').click();
 });
 
-test("child window and new tab handling", async({browser})=>{
+test("@web child window and new tab handling", async({browser})=>{
   const context = await browser.newContext(); // browser context provides new session
   const page = await context.newPage();
   await page.goto("https://www.saucedemo.com");

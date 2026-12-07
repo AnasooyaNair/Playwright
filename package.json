@@ -4,7 +4,12 @@
   "type": "commonjs",
   "description": "",
   "main": "Abstraction.js",
-  "scripts": {},
+  "scripts": {
+    "regression": "npx playwright test",
+    "webtest": "npx playwright test --grep @web",
+    "apitest": "npx playwright test --grep @api"
+   
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

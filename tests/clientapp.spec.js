@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("client app login", async ({ page }) => {
+test("@web client app login", async ({ page }) => {
   await page.goto("https://www.saucedemo.com/");
   await page.locator("#user-name").fill("standarduser");
   await page.locator("#password").fill("secret_sauce");

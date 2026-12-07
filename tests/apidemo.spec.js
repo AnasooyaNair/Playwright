@@ -1,6 +1,6 @@
 const { test, expect } = require("@playwright/test");
 
-test("Get request - Fetch Users", async ({ request }) => {
+test("@api Get request - Fetch Users", async ({ request }) => {
   const response = await request.get(
     "https://jsonplaceholder.typicode.com/users",
   );
@@ -11,7 +11,7 @@ test("Get request - Fetch Users", async ({ request }) => {
   expect(body[0].name).toBe("Leanne Graham");
 });
 
-test("Post request - Create User", async ({ request }) => {
+test("@api Post request - Create User", async ({ request }) => {
   const response = await request.post(
     "https://jsonplaceholder.typicode.com/users",
     {
